@@ -1,0 +1,13 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+#game-container { display: flex; justify-content: center; align-items: center; }
+.tictactoe-board { display: grid; grid-template-columns: repeat(3, 100px); gap: 5px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+.tictactoe-cell { width: 100px; height: 100px; background: #f0f0f0; border: 2px solid #667eea; border-radius: 5px; font-size: 32px; font-weight: bold; cursor: pointer; display: flex; justify-content: center; align-items: center; transition: all 0.3s ease; }
+.tictactoe-cell:hover { background: #e8e8e8; transform: scale(1.05); }
+.snake-canvas, .flappy-canvas { display: block; border: 5px solid white; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+.snake-canvas { background: #1a1a1a; }
+.flappy-canvas { background: #87CEEB; }
+.memory-grid { display: grid; grid-template-columns: repeat(4, 80px); gap: 10px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+.memory-card { width: 80px; height: 80px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border: none; border-radius: 8px; cursor: pointer; font-size: 32px; display: flex; justify-content: center; align-items: center; transition: all 0.3s ease; color: transparent; }
+.memory-card:hover { transform: scale(1.05); }
+.memory-card.revealed { background: white; color: black; box-shadow: inset 0 2px 5px rgba(0,0,0,0.1); }

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magsiter Games</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎮 Magsiter Games</h1>
+    <div class="game-selector">
+      <h2>Select a Game:</h2>
+      <div class="game-list">
+        <button class="game-btn" data-game="tictactoe">
+          <span class="game-icon">⭕</span>
+          <span>Tic Tac Toe</span>
+        </button>
+        <button class="game-btn" data-game="snake">
+          <span class="game-icon">🐍</span>
+          <span>Snake</span>
+        </button>
+        <button class="game-btn" data-game="memory">
+          <span class="game-icon">🧠</span>
+          <span>Memory Match</span>
+        </button>
+        <button class="game-btn" data-game="flappy">
+          <span class="game-icon">🐦</span>
+          <span>Flappy Bird</span>
+        </button>
+      </div>
+    </div>
+    <div class="stats">
+      <h3>Stats</h3>
+      <p>Games Played: <span id="gamesPlayed">0</span></p>
+      <p>Total Score: <span id="totalScore">0</span></p>
+    </div>
+    <div class="settings">
+      <button id="resetStats" class="btn-secondary">Reset Stats</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
